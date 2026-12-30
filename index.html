@@ -1,206 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Salmon, halibut, oysters, and Dungeness crab with Elliott Bay views at Anthony's Pier 66 and Bell Street Diner in Seattle.">
-  <meta name="theme-color" content="#102c3b">
-  <title>Anthony's Pier 66 &amp; Bell Street Diner — Seattle Waterfront</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthony's Pier 66 &amp; Bell Street Diner — Fresh Seafood on the Seattle Waterfront</title>
+<meta name="description" content="Salmon, halibut, oysters, and Dungeness crab with Elliott Bay views. Anthony's Pier 66 & Bell Street Diner, 2201 Alaskan Way, Seattle. 4.3★ from 2,680+ reviews. Reserve a table.">
+<link rel="preload" as="image" href="assets/hero-sunset.webp">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" id="top">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Anthony's Pier 66 and Bell Street Diner">
-        <span class="brand-mark" aria-hidden="true">A</span>
-        <span class="brand-text"><strong>Anthony's Pier 66</strong><span>&amp; Bell Street Diner</span></span>
-      </a>
-      <a class="header-call" href="tel:+12064486688">(206) 448-6688</a>
+
+<!-- HEADER -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Anthony's Pier 66 and Bell Street Diner">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span class="brand-text">
+        <strong>Anthony's Pier 66</strong>
+        <span>&amp; Bell Street Diner</span>
+      </span>
+    </a>
+    <a class="header-call" href="tel:+12064486688" aria-label="Call 206-448-6688">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+      <span>(206) 448-6688</span>
+    </a>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Waterfront dining deck at sunset over Elliott Bay"></div>
+  <div class="hero-scrim"></div>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Seattle Waterfront &middot; Pier 66</p>
+    <h1>Fresh Seafood.<br><em>Seattle Waterfront.</em></h1>
+    <p class="hero-sub">Salmon, halibut, oysters, and Dungeness crab with Elliott Bay views.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener">Reserve a Table</a>
+      <a class="btn btn-ghost" href="#menu">View Menu</a>
     </div>
-  </header>
+    <p class="hero-badge"><span class="stars" aria-hidden="true">&#9733;</span> <strong>4.3</strong> from 2,680+ reviews</p>
+  </div>
+</section>
 
-  <main>
-    <section class="hero">
-      <div class="hero-scrim"></div>
-      <div class="wrap hero-content">
-        <p class="eyebrow">Seattle Waterfront · Pier 66</p>
-        <h1>Fresh Seafood.<br><em>Seattle Waterfront.</em></h1>
-        <p class="hero-sub">Salmon, halibut, oysters, and Dungeness crab with Elliott Bay views.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener noreferrer">Reserve a Table</a>
-          <a class="btn btn-ghost" href="#menu">View Menu</a>
-        </div>
-        <p class="hero-badge"><span class="stars" aria-hidden="true">★</span> <strong>4.3</strong> from 2,680+ reviews</p>
-      </div>
-    </section>
-
-    <section class="status-bar" aria-label="Hours and open status">
-      <div class="wrap">
-        <div class="status-row">
-          <p class="live-badge" id="liveBadge"><span class="dot" aria-hidden="true"></span><span id="liveText">Checking hours…</span></p>
-          <p class="status-hours" id="todayHours">Open daily 11:30 AM – 9:00 PM</p>
-        </div>
-        <p class="holiday-banner">Holiday hours: Dec 24, 3:00 PM – 7:30 PM · Dec 25, closed</p>
-      </div>
-    </section>
-
-    <section class="section" id="menu">
-      <div class="wrap">
-        <p class="eyebrow navy">Signature dishes</p>
-        <h2>What guests come back for</h2>
-        <p class="lead">Fresh Northwest seafood, cooked simply and served with a view.</p>
-        <div class="dish-grid">
-          <article class="dish-card"><div class="visual visual-salmon" role="img" aria-label="Illustrated grilled salmon and halibut"></div><div class="dish-body"><h3>Salmon &amp; Halibut Duet</h3><p>Two Northwest favorites on one plate.</p></div></article>
-          <article class="dish-card"><div class="visual visual-oysters" role="img" aria-label="Illustrated fresh oysters with lemon"></div><div class="dish-body"><h3>Fresh Oysters</h3><p>Shucked to order, served on ice with lemon and mignonette.</p></div></article>
-          <article class="dish-card"><div class="visual visual-crab" role="img" aria-label="Illustrated Dungeness crab salad"></div><div class="dish-body"><h3>Dungeness Crab &amp; Grapefruit Salad</h3><p>Sweet crab, bright citrus, greens.</p></div></article>
-          <article class="dish-card"><div class="visual visual-steak" role="img" aria-label="Illustrated grilled steak with potatoes"></div><div class="dish-body"><h3>New York Steak</h3><p>Grilled with herb butter and roasted potatoes.</p></div></article>
-          <article class="dish-card"><div class="visual visual-asparagus" role="img" aria-label="Illustrated tempura asparagus"></div><div class="dish-body"><h3>Tempura Asparagus</h3><p>Light, crisp, and made to share.</p></div></article>
-          <article class="dish-card"><div class="visual visual-pie" role="img" aria-label="Illustrated apple pie with ice cream"></div><div class="dish-body"><h3>Apple Pie</h3><p>Warm, with vanilla ice cream. The classic finish.</p></div></article>
-        </div>
-        <div class="section-cta"><a class="btn btn-navy" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener noreferrer">Reserve a Table</a></div>
-      </div>
-    </section>
-
-    <section class="section section-sand">
-      <div class="wrap">
-        <p class="eyebrow navy">Two ways to dine</p>
-        <h2>One pier. Two moods.</h2>
-        <div class="dine-grid">
-          <article class="dine-card pier"><p class="dine-tag">Refined</p><h3>Anthony's Pier 66</h3><p>Waterfront dining for celebrations, date nights, and long dinners with a view. Full table service and a wine list built for seafood.</p><a class="btn btn-navy" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener noreferrer">Reserve Pier 66</a></article>
-          <article class="dine-card diner"><p class="dine-tag">Casual</p><h3>Bell Street Diner</h3><p>Same seafood, lighter price, quicker pace. A good pick for lunch, a cruise stop, or a family meal without the wait.</p><a class="btn btn-sea" href="https://www.opentable.com/r/anthonys-bell-street-diner-seattle-seattle" target="_blank" rel="noopener noreferrer">Reserve Bell Street Diner</a></article>
-        </div>
-        <p class="small-note">Walk-ins are welcome. On busy nights we give you an honest wait time before you sit down.</p>
-      </div>
-    </section>
-
-    <section class="view-section">
-      <div class="view-scrim"></div>
-      <div class="wrap view-content">
-        <p class="eyebrow light">The view</p>
-        <h2>Sunset over Elliott Bay</h2>
-        <p>Window tables look out on the ferry lanes, the waterfront, and the Olympic Mountains.</p>
-        <a class="btn btn-gold" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener noreferrer">Request a Window Table</a>
-        <p class="small-note light">Add “window table” in the special request field when you book.</p>
-      </div>
-    </section>
-
-    <section class="section" id="events">
-      <div class="wrap event-layout">
-        <div>
-          <p class="eyebrow navy">Celebrate here</p>
-          <h2>Birthdays, anniversaries, and private dining</h2>
-          <ul class="event-list">
-            <li><strong>Birthdays &amp; anniversaries</strong> — tell us the occasion and we note it on your booking.</li>
-            <li><strong>Private dining</strong> — holiday parties, rehearsal dinners, and corporate lunches.</li>
-            <li><strong>Groups</strong> — we send a quote within 1 hour.</li>
-          </ul>
-        </div>
-        <form class="quote-form" id="quoteForm">
-          <h3>Get an Event Quote</h3>
-          <div class="form-row">
-            <label>Name<input type="text" name="name" autocomplete="name" required placeholder="Your name"></label>
-            <label>Email or phone<input type="text" name="contact" autocomplete="email" required placeholder="you@email.com or phone"></label>
-          </div>
-          <div class="form-row">
-            <label>Event type<select name="type" required><option value="">Choose one</option><option>Birthday</option><option>Anniversary</option><option>Holiday party</option><option>Rehearsal dinner</option><option>Corporate lunch</option><option>Other</option></select></label>
-            <label>Guests<input type="number" name="guests" min="1" max="300" required placeholder="e.g. 20"></label>
-          </div>
-          <label>Event date<input type="date" name="date" required></label>
-          <button class="btn btn-navy" type="submit">Get an Event Quote</button>
-          <p class="form-msg" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-
-    <section class="section section-navy">
-      <div class="wrap">
-        <p class="eyebrow light">Reviews</p>
-        <h2>4.3 stars from 2,680+ guests</h2>
-        <div class="review-grid">
-          <blockquote><p class="stars" aria-label="5 stars">★★★★★</p><p>“The oysters were the freshest I've had in Seattle. Our server walked us through every one.”</p><footer>Guest review · Food</footer></blockquote>
-          <blockquote><p class="stars" aria-label="5 stars">★★★★★</p><p>“We sat by the window at sunset. The view alone is worth the trip.”</p><footer>Guest review · View</footer></blockquote>
-          <blockquote><p class="stars" aria-label="4 stars">★★★★☆</p><p>“Salmon and halibut were cooked perfectly. Friendly, knowledgeable staff.”</p><footer>Guest review · Service</footer></blockquote>
-        </div>
-        <div class="section-cta"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Anthony%27s+Pier+66+%26+Bell+Street+Diner+Seattle" target="_blank" rel="noopener noreferrer">Read all Google reviews</a></div>
-      </div>
-    </section>
-
-    <section class="section section-sand">
-      <div class="wrap">
-        <p class="eyebrow navy">Visitor tips</p>
-        <h2>Plan a smooth visit</h2>
-        <div class="tips-grid">
-          <div class="tip"><h3>Best times</h3><p>Weekday lunch 11:30 AM – 1:00 PM and early dinner 4:00 – 5:30 PM are the quietest. Book ahead for Friday and Saturday nights.</p></div>
-          <div class="tip"><h3>Parking</h3><p>Parking is on Pier 66 and nearby lots on Alaskan Way. Arrive 10–15 minutes early on event nights.</p></div>
-          <div class="tip"><h3>Pike Place Market</h3><p>We are a short walk south along the waterfront from Pike Place Market.</p></div>
-          <div class="tip"><h3>Accessibility</h3><p>Step-free entrance, accessible restrooms, and wheelchair-friendly seating. Tell us what you need when you book.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap narrow">
-        <p class="eyebrow navy">FAQ</p>
-        <h2>Good to know</h2>
-        <div class="faq">
-          <details open><summary>Do you take reservations?</summary><p>Yes. Reserve online or call <a href="tel:+12064486688">(206) 448-6688</a>. We confirm every booking by text or email.</p></details>
-          <details><summary>Can we walk in?</summary><p>Yes. Walk-ins are welcome at both Pier 66 and Bell Street Diner. On busy nights we tell you the real wait time before you sit down.</p></details>
-          <details><summary>Is there a kids' menu?</summary><p>Yes. Both dining rooms have a kids' menu.</p></details>
-          <details><summary>Do you have gluten-free and vegetarian options?</summary><p>Yes. Ask your server for the gluten-free and vegetarian choices. We label them on the menu.</p></details>
-          <details><summary>Do you sell gift cards?</summary><p>Yes. Gift cards are available for both restaurants. Ask at the host stand or call us.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-sea">
-      <div class="wrap narrow signup">
-        <p class="eyebrow light">Stay in the loop</p>
-        <h2>Get seasonal menu news and an anniversary treat.</h2>
-        <form class="signup-form" id="signupForm">
-          <label class="sr-only" for="signupEmail">Email</label>
-          <input id="signupEmail" type="email" name="email" autocomplete="email" placeholder="Email address" required>
-          <label class="sr-only" for="signupPhone">Mobile number (optional)</label>
-          <input id="signupPhone" type="tel" name="phone" autocomplete="tel" placeholder="Mobile number (optional)">
-          <button class="btn btn-gold" type="submit">Sign Me Up</button>
-          <p class="form-msg" role="status" aria-live="polite"></p>
-        </form>
-        <p class="small-note light">Menu news, an anniversary treat 7 days ahead, and a locals' night invite. Unsubscribe anytime.</p>
-      </div>
-    </section>
-
-    <section class="section section-sand" id="visit">
-      <div class="wrap">
-        <p class="eyebrow navy">Visit</p>
-        <h2>Find us on the waterfront</h2>
-        <div class="visit-grid">
-          <div class="map-box"><iframe title="Map showing Anthony's Pier 66 at 2201 Alaskan Way, Seattle" src="https://www.google.com/maps?q=2201+Alaskan+Way,+Seattle,+WA+98121&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-          <div class="visit-info">
-            <p class="visit-address">2201 Alaskan Way<br>Seattle, WA 98121</p>
-            <p><a class="visit-phone" href="tel:+12064486688">(206) 448-6688</a></p>
-            <dl class="hours-list"><dt>Daily</dt><dd>11:30 AM – 9:00 PM</dd><dt>Dec 24</dt><dd>3:00 PM – 7:30 PM</dd><dt>Dec 25</dt><dd>Closed</dd></dl>
-            <div class="visit-actions">
-              <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&amp;destination=2201+Alaskan+Way%2C+Seattle%2C+WA+98121" target="_blank" rel="noopener noreferrer">Get Directions</a>
-              <a class="btn btn-outline" href="tel:+12064486688">Call</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p class="footer-brand">Anthony's Pier 66 &amp; Bell Street Diner</p>
-      <p>2201 Alaskan Way, Seattle, WA 98121 · <a href="tel:+12064486688">(206) 448-6688</a></p>
-      <p class="small-note light">Website preview mockup. Hours and reviews shown as provided.</p>
+<!-- 2. OPEN NOW BAR -->
+<section class="status-bar" aria-label="Hours and open status">
+  <div class="wrap">
+    <div class="status-row">
+      <p class="live-badge" id="liveBadge"><span class="dot" aria-hidden="true"></span><span id="liveText">Checking hours…</span></p>
+      <p class="status-hours" id="todayHours">Open daily 11:30 AM – 9:00 PM</p>
     </div>
-  </footer>
+    <div class="holiday-banner" id="holidayBanner" hidden>
+      <span class="holiday-tag">Holiday hours</span>
+      <span id="holidayText">Dec 24: 3:00 PM – 7:30 PM &nbsp;&middot;&nbsp; Dec 25: Closed</span>
+    </div>
+  </div>
+</section>
 
-  <nav class="sticky-bar" aria-label="Quick actions">
-    <a class="sticky-btn primary" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener noreferrer">Reserve</a>
-    <a class="sticky-btn" href="tel:+12064486688">Call</a>
-    <a class="sticky-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=2201+Alaskan+Way%2C+Seattle%2C+WA+98121" target="_blank" rel="noopener noreferrer">Directions</a>
-  </nav>
-  <script src="script.js"></script>
+<!-- 3. SIGNATURE DISHES -->
+<section class="section" id="menu">
+  <div class="wrap">
+    <p class="eyebrow navy">Signature dishes</p>
+    <h2>What guests come back for</h2>
+    <p class="lead">Fresh Northwest seafood, cooked simply and served with a view.</p>
+    <div class="dish-grid">
+      <article class="dish-card">
+        <img src="assets/salmon-halibut.webp" width="800" height="800" loading="lazy" alt="Grilled salmon and halibut duet on a white plate">
+        <div class="dish-body">
+          <h3>Salmon &amp; Halibut Duet</h3>
+          <p>Two Northwest favorites on one plate.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="assets/oysters.webp" width="800" height="800" loading="lazy" alt="Fresh oysters on the half shell on crushed ice with lemon">
+        <div class="dish-body">
+          <h3>Fresh Oysters</h3>
+          <p>Shucked to order, served on ice with lemon and mignonette.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="assets/crab-salad.webp" width="800" height="800" loading="lazy" alt="Dungeness crab and grapefruit salad with mixed greens">
+        <div class="dish-body">
+          <h3>Dungeness Crab &amp; Grapefruit Salad</h3>
+          <p>Sweet crab, bright citrus, greens.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="assets/steak.webp" width="800" height="800" loading="lazy" alt="Grilled New York steak with herb butter and roasted potatoes">
+        <div class="dish-body">
+          <h3>New York Steak</h3>
+          <p>Grilled with herb butter and roasted potatoes.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="assets/asparagus.webp" width="800" height="800" loading="lazy" alt="Crispy tempura asparagus with dipping sauce">
+        <div class="dish-body">
+          <h3>Tempura Asparagus</h3>
+          <p>Light, crisp, and made to share.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="assets/apple-pie.webp" width="800" height="800" loading="lazy" alt="Warm apple pie with vanilla ice cream">
+        <div class="dish-body">
+          <h3>Apple Pie</h3>
+          <p>Warm, with vanilla ice cream. The classic finish.</p>
+        </div>
+      </article>
+    </div>
+    <div class="section-cta">
+      <a class="btn btn-navy" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener">Reserve a Table</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. TWO WAYS TO DINE -->
+<section class="section section-sand">
+  <div class="wrap">
+    <p class="eyebrow navy">Two ways to dine</p>
+    <h2>One pier. Two moods.</h2>
+    <div class="dine-grid">
+      <article class="dine-card pier">
+        <p class="dine-tag">Refined</p>
+        <h3>Anthony's Pier 66</h3>
+        <p>Waterfront dining for celebrations, date nights, and long dinners with a view. Full table service and a wine list built for seafood.</p>
+        <a class="btn btn-navy" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener">Reserve Pier 66</a>
+      </article>
+      <article class="dine-card diner">
+        <p class="dine-tag">Casual</p>
+        <h3>Bell Street Diner</h3>
+        <p>Same seafood, lighter price, quicker pace. A good pick for lunch, a cruise stop, or a family meal without the wait.</p>
+        <a class="btn btn-sea" href="https://www.opentable.com/r/anthonys-bell-street-diner-seattle-seattle" target="_blank" rel="noopener">Reserve Bell Street Diner</a>
+      </article>
+    </div>
+    <p class="small-note">Walk-ins are welcome. On busy nights we give you an honest wait time before you sit down.</p>
+  </div>
+</section>
+
+<!-- 5. THE VIEW -->
+<section class="view-section">
+  <img src="assets/view-sunset.webp" width="1568" height="672" loading="lazy" alt="Sunset over Elliott Bay from a window table at Anthony's Pier 66">
+  <div class="view-scrim"></div>
+  <div class="wrap view-content">
+    <p class="eyebrow light">The view</p>
+    <h2>Sunset over Elliott Bay</h2>
+    <p>Window tables look out on the ferry lanes, the waterfront, and the Olympic Mountains.</p>
+    <a class="btn btn-gold" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener">Request a Window Table</a>
+    <p class="small-note light">Add “window table” in the special request field when you book.</p>
+  </div>
+</section>
+
+<!-- 6. CELEBRATE HERE -->
+<section class="section" id="events">
+  <div class="wrap">
+    <p class="eyebrow navy">Celebrate here</p>
+    <h2>Birthdays, anniversaries, and private dining</h2>
+    <ul class="event-list">
+      <li><strong>Birthdays &amp; anniversaries</strong> — tell us the occasion and we note it on your booking.</li>
+      <li><strong>Private dining</strong> — holiday parties, rehearsal dinners, and corporate lunches.</li>
+      <li><strong>Groups</strong> — we send a quote within 1 hour.</li>
+    </ul>
+    <form class="quote-form" id="quoteForm" novalidate>
+      <h3>Get an Event Quote</h3>
+      <div class="form-row">
+        <label>Name<input type="text" name="name" autocomplete="name" required placeholder="Your name"></label>
+        <label>Email or phone<input type="text" name="contact" autocomplete="email" required placeholder="you@email.com"></label>
+      </div>
+      <div class="form-row">
+        <label>Event type
+          <select name="type" required>
+            <option value="">Choose one</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Holiday party</option>
+            <option>Rehearsal dinner</option>
+            <option>Corporate lunch</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Guests<input type="number" name="guests" min="1" max="300" required placeholder="e.g. 20"></label>
+      </div>
+      <label>Event date<input type="date" name="date" required></label>
+      <button class="btn btn-navy" type="submit">Get an Event Quote</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- 7. REVIEWS -->
+<section class="section section-navy">
+  <div class="wrap">
+    <p class="eyebrow light">Reviews</p>
+    <h2>4.3 stars from 2,680+ guests</h2>
+    <div class="review-grid">
+      <blockquote>
+        <p class="stars" aria-label="5 stars">★★★★★</p>
+        <p>“The oysters were the freshest I've had in Seattle. Our server walked us through every one.”</p>
+        <footer>Guest review &middot; Food</footer>
+      </blockquote>
+      <blockquote>
+        <p class="stars" aria-label="5 stars">★★★★★</p>
+        <p>“We sat by the window at sunset. The view alone is worth the trip.”</p>
+        <footer>Guest review &middot; View</footer>
+      </blockquote>
+      <blockquote>
+        <p class="stars" aria-label="4 stars">★★★★☆</p>
+        <p>“Salmon and halibut were cooked perfectly. Friendly, knowledgeable staff.”</p>
+        <footer>Guest review &middot; Service</footer>
+      </blockquote>
+    </div>
+    <div class="section-cta">
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Anthony%27s+Pier+66+%26+Bell+Street+Diner+Seattle" target="_blank" rel="noopener">Read all Google reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. VISITOR TIPS -->
+<section class="section section-sand">
+  <div class="wrap">
+    <p class="eyebrow navy">Visitor tips</p>
+    <h2>Plan a smooth visit</h2>
+    <div class="tips-grid">
+      <div class="tip"><h3>Best times</h3><p>Weekday lunch 11:30 AM – 1:00 PM and early dinner 4:00 – 5:30 PM are the quietest. Book ahead for Friday and Saturday nights.</p></div>
+      <div class="tip"><h3>Parking</h3><p>Parking is on Pier 66 and nearby lots on Alaskan Way. Arrive 10–15 minutes early on event nights.</p></div>
+      <div class="tip"><h3>Pike Place Market</h3><p>We are a short walk south along the waterfront from Pike Place Market.</p></div>
+      <div class="tip"><h3>Accessibility</h3><p>Step-free entrance, accessible restrooms, and wheelchair-friendly seating. Tell us what you need when you book.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="section">
+  <div class="wrap narrow">
+    <p class="eyebrow navy">FAQ</p>
+    <h2>Good to know</h2>
+    <div class="faq">
+      <details open>
+        <summary>Do you take reservations?</summary>
+        <p>Yes. Reserve online or call <a href="tel:+12064486688">(206) 448-6688</a>. We confirm every booking by text or email.</p>
+      </details>
+      <details>
+        <summary>Can we walk in?</summary>
+        <p>Yes. Walk-ins are welcome at both Pier 66 and Bell Street Diner. On busy nights we tell you the real wait time before you sit down.</p>
+      </details>
+      <details>
+        <summary>Is there a kids' menu?</summary>
+        <p>Yes. Both dining rooms have a kids' menu.</p>
+      </details>
+      <details>
+        <summary>Do you have gluten-free and vegetarian options?</summary>
+        <p>Yes. Ask your server for the gluten-free and vegetarian choices. We label them on the menu.</p>
+      </details>
+      <details>
+        <summary>Do you sell gift cards?</summary>
+        <p>Yes. Gift cards are available for both restaurants. Ask at the host stand or call us.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 10. EMAIL / SMS SIGNUP -->
+<section class="section section-sea">
+  <div class="wrap narrow signup">
+    <p class="eyebrow light">Stay in the loop</p>
+    <h2>Get seasonal menu news and an anniversary treat.</h2>
+    <form class="signup-form" id="signupForm" novalidate>
+      <label class="sr-only" for="signupEmail">Email</label>
+      <input id="signupEmail" type="email" name="email" autocomplete="email" placeholder="Email address" required>
+      <label class="sr-only" for="signupPhone">Mobile number (optional)</label>
+      <input id="signupPhone" type="tel" name="phone" autocomplete="tel" placeholder="Mobile number (optional)">
+      <button class="btn btn-gold" type="submit">Sign Me Up</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="small-note light">Menu news, an anniversary treat 7 days ahead, and a locals' night invite. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- 11. VISIT -->
+<section class="section section-sand" id="visit">
+  <div class="wrap">
+    <p class="eyebrow navy">Visit</p>
+    <h2>Find us on the waterfront</h2>
+    <div class="visit-grid">
+      <div class="map-box">
+        <iframe title="Map showing Anthony's Pier 66 at 2201 Alaskan Way, Seattle" src="https://www.google.com/maps?q=2201+Alaskan+Way,+Seattle,+WA+98121&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="visit-info">
+        <p class="visit-address">2201 Alaskan Way<br>Seattle, WA 98121</p>
+        <p><a class="visit-phone" href="tel:+12064486688">(206) 448-6688</a></p>
+        <dl class="hours-list">
+          <dt>Daily</dt><dd>11:30 AM – 9:00 PM</dd>
+          <dt>Dec 24</dt><dd>3:00 PM – 7:30 PM</dd>
+          <dt>Dec 25</dt><dd>Closed</dd>
+        </dl>
+        <div class="visit-actions">
+          <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&amp;destination=2201+Alaskan+Way%2C+Seattle%2C+WA+98121" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" href="tel:+12064486688">Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">Anthony's Pier 66 &amp; Bell Street Diner</p>
+    <p>2201 Alaskan Way, Seattle, WA 98121 &middot; <a href="tel:+12064486688">(206) 448-6688</a></p>
+    <p class="small-note light">Website preview mockup. Hours and reviews shown as provided.</p>
+  </div>
+</footer>
+
+<!-- 12. STICKY BOTTOM BAR -->
+<nav class="sticky-bar" aria-label="Quick actions">
+  <a class="sticky-btn primary" href="https://www.opentable.com/r/anthonys-pier-66-seattle" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M7 2v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm12 8v9H5v-9z"/></svg>
+    Reserve
+  </a>
+  <a class="sticky-btn" href="tel:+12064486688">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+    Call
+  </a>
+  <a class="sticky-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=2201+Alaskan+Way%2C+Seattle%2C+WA+98121" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+    Directions
+  </a>
+</nav>
+
+<script src="script.js"></script>
 </body>
 </html>
